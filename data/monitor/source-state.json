@@ -6,21 +6,21 @@
       "canonicalUrl": "https://aaai.org/conference/aaai/aaai-26/",
       "finalUrl": "https://aaai.org/conference/aaai/aaai-26/",
       "kind": "available",
-      "sha256": "e0b225a57d74b4fc7524b324dddd4226974a4e36b5e2155501950457153751fd"
+      "sha256": "e057c38553ca3517cdf9e4f29682082f8ef9e2f5dcdb076b20ff3c7e67ced26c"
     },
     "aaai-2027": {
       "id": "aaai-2027",
       "canonicalUrl": "https://aaai.org/conference/aaai/aaai-27/",
       "finalUrl": "https://aaai.org/conference/aaai/aaai-27/",
       "kind": "available",
-      "sha256": "41d6d858f7dfb107c72910d07a1ebc5d36e70fde0487c3655e746ebe0d7ff42d"
+      "sha256": "293722135888f1306f0d793ac399c17bd49fc88fc36dde23bd984aaef963c482"
     },
     "accv-2026": {
       "id": "accv-2026",
       "canonicalUrl": "https://accv2026.org/",
       "finalUrl": "https://accv2026.org/",
       "kind": "available",
-      "sha256": "858c96332cc4816b58af34c64d26a03a2cbdfeff551f575e5208710249bfca8a"
+      "sha256": "d709adaecd558b9c9ab80835a2168176b445af1ad59b074ee8761690571edbd7"
     },
     "acl-2026": {
       "id": "acl-2026",
@@ -34,42 +34,40 @@
       "canonicalUrl": "https://www.acmmm.org/",
       "finalUrl": "https://www.acmmm.org/",
       "kind": "available",
-      "sha256": "1b3428b0a898f66dc92a5bd517f882d06dada0164d805cabae627107cda05a47"
+      "sha256": "56cc7542aa4f602c361213265375179422be984acfd0b4b499cdcb1a5ac5e1ac"
     },
     "acmmm-2026": {
       "id": "acmmm-2026",
       "canonicalUrl": "https://2026.acmmm.org/",
       "finalUrl": "https://2026.acmmm.org/",
       "kind": "available",
-      "sha256": "cbcc2738a33ff13cddc0f66b1b6bf836acf41ebf21faf5e3c495bccc011e5da0"
+      "sha256": "775794bad24dbbc8cabace5243485b51ff07789076cc7dbb4aa38d0615707020"
     },
     "aicas-2026": {
       "id": "aicas-2026",
       "canonicalUrl": "https://2026.ieee-aicas.org/",
       "finalUrl": "https://2026.ieee-aicas.org/",
       "kind": "available",
-      "sha256": "8d33f4eee4b67349b22ece6d6bee9d299a48f3fa11e4cdf200e34f1ccbe91822"
+      "sha256": "987bfc8737b33e33704808cfc3fe0b002fcc9d51b98b42ff0a6a09714dcd4060"
     },
     "aicas-2027": {
       "id": "aicas-2027",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and",
-      "finalUrl": "https://ieee-cas.org/event/conference/2027-ieee-9th-international-conference-artificial-intelligence-circuits-and",
-      "kind": "available",
-      "sha256": "bcd50edba349b6c7b248d6c290eb53ac261540579ebba1eea73221e133d2ca32"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "aistats-2026": {
       "id": "aistats-2026",
       "canonicalUrl": "https://virtual.aistats.org/",
       "finalUrl": "https://virtual.aistats.org/",
       "kind": "available",
-      "sha256": "9ded95fa24d564ac72a21c95ebd251baf8209d19a9cfdb00fb8c09f4aadb45b6"
+      "sha256": "9766b782e6e7457448ec7dd016f102763ec6a5e5e3935100aeb1098b8f040ad7"
     },
     "apccas-2026": {
       "id": "apccas-2026",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2026-ieee-asia-pacific-conference-circuits-and-systems",
-      "finalUrl": "https://ieee-cas.org/event/conference/2026-ieee-asia-pacific-conference-circuits-and-systems",
-      "kind": "available",
-      "sha256": "bd67b490dd87f4c7135c83d7e0a102128fd83b12222114601e05d942a2ea6492"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "asp-dac-2026": {
       "id": "asp-dac-2026",
@@ -83,7 +81,7 @@
       "canonicalUrl": "https://www.aspdac.com/aspdac2027/",
       "finalUrl": "https://www.aspdac.com/aspdac2027/",
       "kind": "available",
-      "sha256": "abd382b0e1ded179f474178d0fce6c442dfe6df45f52d6458fb3883882590448"
+      "sha256": "1a9452f2bb56e37823bb7fcc3c9cd2814199c4ac2a43953e160c9598519dff37"
     },
     "asplos-spring-2026": {
       "id": "asplos-spring-2026",
@@ -104,7 +102,7 @@
       "canonicalUrl": "https://www.asplos-conference.org/",
       "finalUrl": "https://www.asplos-conference.org/",
       "kind": "available",
-      "sha256": "c5541e663d246c764eea0c6c722c22cc807f91bdfb01be671df5b53b7a9193c7"
+      "sha256": "dcbff20ebb99cb9ac8704ce3cad183479b2b3c739c8e6c8f4d8fe1b2a4169096"
     },
     "asplos-summer-2026": {
       "id": "asplos-summer-2026",
@@ -125,70 +123,69 @@
       "canonicalUrl": "https://www.asplos-conference.org/",
       "finalUrl": "https://www.asplos-conference.org/",
       "kind": "available",
-      "sha256": "c5541e663d246c764eea0c6c722c22cc807f91bdfb01be671df5b53b7a9193c7"
+      "sha256": "dcbff20ebb99cb9ac8704ce3cad183479b2b3c739c8e6c8f4d8fe1b2a4169096"
     },
     "asscc-2026": {
       "id": "asscc-2026",
       "canonicalUrl": "https://www.a-sscc2026.org/",
       "finalUrl": "https://www.a-sscc2026.org/",
       "kind": "available",
-      "sha256": "72ad4ef4425ad043316a755e5685ca306b0cef43fc4918e9cf7907f8c3d3c301"
+      "sha256": "e4b18797ab62d839d11d2c633c9ece34a727da6d516ce46ed2c94d80f58c4512"
     },
     "avss-2026": {
       "id": "avss-2026",
       "canonicalUrl": "https://www.avss2026.org/",
       "finalUrl": "https://www.avss2026.org/",
       "kind": "available",
-      "sha256": "e4f0017ba577003a0e32fd04f8bbbb136a5d0d6500454057f0d3d87c76a1c167"
+      "sha256": "0139ad4a0596c15b9e4fcdfb3bdf3978ea4b4bda93590b4cce957b1fc527bbcc"
     },
     "biocas-2026": {
       "id": "biocas-2026",
       "canonicalUrl": "https://2026.ieee-biocas.org/",
       "finalUrl": "https://2026.ieee-biocas.org/",
       "kind": "available",
-      "sha256": "8d67924a2a56a8ce12001aa11acf66549727c43d9763b275d84c85ddabf0eeb1"
+      "sha256": "01a18f52443f9ec15bfadd4f202e720556024b099e587cf07ca41a3a06df4f65"
     },
     "biocas-2027": {
       "id": "biocas-2027",
       "canonicalUrl": "https://2027.ieee-biocas.org/",
       "finalUrl": "https://2027.ieee-biocas.org/",
       "kind": "available",
-      "sha256": "9c79636f9c963d44a0aee9d0936745b1b52360ec98ddedcbcab0d935825d44e5"
+      "sha256": "a831d51e0a29493b50fefea240177a569b205f93f968b9ce4087fe492339fa10"
     },
     "bmvc-2026": {
       "id": "bmvc-2026",
       "canonicalUrl": "https://bmvc2026.bmva.org/",
       "finalUrl": "https://bmvc2026.bmva.org/",
       "kind": "available",
-      "sha256": "f029a9e2f942a40023085c9df9f731bc729dba028c29c9efcfbf8ff83555d338"
+      "sha256": "009ed58980eeb4a68b3c2380bf2f2636a99133be6c73a7b5e1f96d9ba552b778"
     },
     "cases-2026": {
       "id": "cases-2026",
       "canonicalUrl": "https://esweek.org/cases/",
       "finalUrl": "https://esweek.org/cases/",
       "kind": "available",
-      "sha256": "bb9edd959fc06d2e2c36a67135bd72a4c01b1ed8481f156a8f982dcfdbd1df8b"
+      "sha256": "944b84611619b1796328401372715e32a3c495a0db3304d4d7c4adbb2a9aa556"
     },
     "cicc-2026": {
       "id": "cicc-2026",
       "canonicalUrl": "https://www.ieee-cicc.org/",
       "finalUrl": "https://www.ieee-cicc.org/",
       "kind": "available",
-      "sha256": "d104271cbfde1e79ea406fe536e1b526b640e20054f10e5ceb0b1305178d1a58"
+      "sha256": "1d9c91db4adb4cd7d19c91fba23ab9406a8cabd45a7520c90293554408aa10a0"
     },
     "cicc-2027": {
       "id": "cicc-2027",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2027-ieee-custom-integrated-circuits-conference",
-      "finalUrl": "https://ieee-cas.org/event/conference/2027-ieee-custom-integrated-circuits-conference",
-      "kind": "available",
-      "sha256": "f08a4909ca071b9ceeab39a58265af8a1f5e9530f3af4e9b257a730c1b62f6f0"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "cikm-2026": {
       "id": "cikm-2026",
       "canonicalUrl": "https://cikm2026.diag.uniroma1.it/",
       "finalUrl": "https://cikm2026.diag.uniroma1.it/",
       "kind": "available",
-      "sha256": "f66598f22619c82761e7112a4527a8b4d6503ad98a137fe9d688e06e74c4cedb"
+      "sha256": "e498884c80e670e5398b7a855a09ee1b85aa58621390ab94fdc1d18e4e90cf4a"
     },
     "coling-2026": {
       "id": "coling-2026",
@@ -202,35 +199,35 @@
       "canonicalUrl": "https://2027.coling-iccl.org/",
       "finalUrl": "https://2027.coling-iccl.org/",
       "kind": "available",
-      "sha256": "7a5141747f16218cbcac73ad8e3695fef7243c28d5141ed3d190c7b877a80d60"
+      "sha256": "19bcbe58c7f7e601b66e83baabcdda2969a9ad451fc60cb0cca51c1a50f77d0c"
     },
     "corl-2026": {
       "id": "corl-2026",
       "canonicalUrl": "https://www.corl.org/",
       "finalUrl": "https://www.corl.org/",
       "kind": "available",
-      "sha256": "edeab1ddbd5cd603a0f09f745e6cd9f1955a0c5aa6bd5a4379f8e08a00616139"
+      "sha256": "2dda1096b91abcdf4f4cc7185fe46dd34bc2ef8cf3ea4aedbe9284e706d4b44c"
     },
     "cvpr-2026": {
       "id": "cvpr-2026",
       "canonicalUrl": "https://cvpr.thecvf.com/",
       "finalUrl": "https://cvpr.thecvf.com/",
       "kind": "available",
-      "sha256": "56a5011454f1647ec5e0aba39d83cb438ffc0cd7b6d9c102ed41e88289d82649"
+      "sha256": "d4181c63f08ef9fc008d764bf57104a89346605d42b781bb35d9efc4911d9496"
     },
     "cvpr-2026:additional-1": {
       "id": "cvpr-2026:additional-1",
       "canonicalUrl": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
       "finalUrl": "https://cvpr.thecvf.com/Conferences/2026/CallForPapers",
       "kind": "available",
-      "sha256": "29b893704d702a66b555a6fbcd3791734867d915f848e0e2e20733341bb473a2"
+      "sha256": "aa6c14c9630721bc346fd72055b2ca56fe2a3294596384f0a0cd1d06f482aaa4"
     },
     "cvpr-2027": {
       "id": "cvpr-2027",
       "canonicalUrl": "https://cvpr.thecvf.com/",
       "finalUrl": "https://cvpr.thecvf.com/",
       "kind": "available",
-      "sha256": "30452e11cddab107940f8b611b0f67b63bc6622846e3df6709729d2f2d62cffd"
+      "sha256": "e1ee8cc116f8cb3e7df693c2eed5a4fb7235150321158934024683788587e46d"
     },
     "dac-2026": {
       "id": "dac-2026",
@@ -243,21 +240,21 @@
       "canonicalUrl": "https://dac.com/2026/events/dac-2027",
       "finalUrl": "https://dac.com/2026/events/dac-2027",
       "kind": "available",
-      "sha256": "ac6ad20970b89fbdbae2c51e11aa67128ca1cb43b3fa420a565870a5986eea6b"
+      "sha256": "695aefefd8e9e10080d4393836af437daa6695d68d6f50869a87b2d68cf3fc7d"
     },
     "date-2026": {
       "id": "date-2026",
       "canonicalUrl": "https://www.date-conference.com/",
       "finalUrl": "https://www.date-conference.com/",
       "kind": "available",
-      "sha256": "4328bf70e9eb2409145cb58a308331433381386c3f69004859158237a5a06d8d"
+      "sha256": "c10dfbc4a89ccc29dbe68b076c80541ca55a3ec04d56186a60a30ee0c0997ea7"
     },
     "date-2027": {
       "id": "date-2027",
       "canonicalUrl": "https://www.date-conference.com/",
       "finalUrl": "https://www.date-conference.com/",
       "kind": "available",
-      "sha256": "abb5f3fd127dfe46bfe2c59b9a0bc69dd556ee1ed2a922baaac224e1508b498f"
+      "sha256": "3dfd9df57e299803ee15ace8d9b7b4685c3599d771de67576ad228081801d3a8"
     },
     "ecai-2026": {
       "id": "ecai-2026",
@@ -270,35 +267,35 @@
       "canonicalUrl": "https://eccv.ecva.net/Conferences/2026",
       "finalUrl": "https://eccv.ecva.net/Conferences/2026",
       "kind": "available",
-      "sha256": "a4498e511f8597bf28d0af395a6ce406067e5eba0fecd62cc4c6308ba9938617"
+      "sha256": "71af12b3aadf98e11940b153c3d9ca2efa99012baa7bb25a8cfb74f9a62fd3c7"
     },
     "eccv-2026:additional-1": {
       "id": "eccv-2026:additional-1",
       "canonicalUrl": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
       "finalUrl": "https://eccv.ecva.net/Conferences/2026/CallForPapers",
       "kind": "available",
-      "sha256": "6ac5c57ec50be9157d273ad9b65584cdc9e8a93b12bb9b6ec56eac91b572521f"
+      "sha256": "cc4a62ed3dd50d56eee3994e451d1d1e6a11f7ef386b9ebf45a207ed9f746ffb"
     },
     "emnlp-2026": {
       "id": "emnlp-2026",
       "canonicalUrl": "https://2026.emnlp.org/",
       "finalUrl": "https://2026.emnlp.org/",
       "kind": "available",
-      "sha256": "870d36e2ab39acac9ff95504f77013bc5c6610858ce3d2f477912f006c2d5887"
+      "sha256": "f8622c50a82b97d102df8d92c57752c24a587d0f5738ddeb12ef2f1b8207037f"
     },
     "esscirc-2026": {
       "id": "esscirc-2026",
       "canonicalUrl": "https://www.esserc2026.org/papers",
       "finalUrl": "https://www.esserc2026.org/papers",
       "kind": "available",
-      "sha256": "cafcbbf9ab8f74b85b07dc6c6b62b74312b803beeebbf2302d6875b3fc6d9d9d"
+      "sha256": "328f7c476368b3678a462b7fc1594252276a5a4d3984ab22a396b054e7e64e32"
     },
     "esscirc-2027": {
       "id": "esscirc-2027",
       "canonicalUrl": "https://www.esserc2027.org/",
       "finalUrl": "https://www.esserc2027.org/",
       "kind": "available",
-      "sha256": "f564d2aff4fa43479398b9399b51ac8cf563688c35e530f6955a2d39098375fd"
+      "sha256": "0ccc09bca8046a8098ccf3ed1c5a05158faf2d31b0e72e370e57ed54a293f6ce"
     },
     "europar-2026": {
       "id": "europar-2026",
@@ -326,28 +323,28 @@
       "canonicalUrl": "https://2027.eurosys.org/index.html",
       "finalUrl": "https://2027.eurosys.org/index.html",
       "kind": "available",
-      "sha256": "181a86919e235c92fdbeb97b74dd6555cde4588267a768576cd84cb1332e88ef"
+      "sha256": "a08669c2d798147d600dfdf22de3cb45610f9b5cdf88e167e9b047a3ddc63ffb"
     },
     "eurosys-2027-spring": {
       "id": "eurosys-2027-spring",
       "canonicalUrl": "https://2027.eurosys.org/index.html",
       "finalUrl": "https://2027.eurosys.org/index.html",
       "kind": "available",
-      "sha256": "181a86919e235c92fdbeb97b74dd6555cde4588267a768576cd84cb1332e88ef"
+      "sha256": "a08669c2d798147d600dfdf22de3cb45610f9b5cdf88e167e9b047a3ddc63ffb"
     },
     "fpga-2026": {
       "id": "fpga-2026",
       "canonicalUrl": "https://www.isfpga.org/",
       "finalUrl": "https://www.isfpga.org/",
       "kind": "available",
-      "sha256": "dee3901d09941dda5f1a676de4dfb86c7b8e3feeaef83270c4267f5cb4a41079"
+      "sha256": "109bb70820a38ce55ff33170c2a9798e4ee73abc1e06e5f07166a74ebe73a3e4"
     },
     "fpga-2027": {
       "id": "fpga-2027",
       "canonicalUrl": "https://www.isfpga.org/",
       "finalUrl": "https://www.isfpga.org/",
       "kind": "available",
-      "sha256": "dee3901d09941dda5f1a676de4dfb86c7b8e3feeaef83270c4267f5cb4a41079"
+      "sha256": "109bb70820a38ce55ff33170c2a9798e4ee73abc1e06e5f07166a74ebe73a3e4"
     },
     "hpca-2026": {
       "id": "hpca-2026",
@@ -360,7 +357,7 @@
       "canonicalUrl": "https://2026.hpca-conf.org/dates",
       "finalUrl": "https://2026.hpca-conf.org/dates",
       "kind": "available",
-      "sha256": "5abbab1f793197b51160a05e0b1a6347576869d334bceb1398b08eadbe8ecc70"
+      "sha256": "a21d8bd398190028d9fc7f13706f676864f05777556b7c80be9fe5f2791aa5d9"
     },
     "hpca-2027": {
       "id": "hpca-2027",
@@ -380,14 +377,14 @@
       "canonicalUrl": "https://2027.ieeeicassp.org/",
       "finalUrl": "https://2027.ieeeicassp.org/",
       "kind": "available",
-      "sha256": "ca5b364db5f9c9758eac5ffb3f6c6dfd16ac0ed90a1d8f4d8e949c564c253bae"
+      "sha256": "c0f91391e6438a47a9517aba762aa05bec73454640926e478ae74528892fe4c3"
     },
     "iccad-2026": {
       "id": "iccad-2026",
       "canonicalUrl": "https://www.iccad-conf.com/",
       "finalUrl": "https://www.iccad-conf.com/",
       "kind": "available",
-      "sha256": "d65b71941118fbfb264fdc8d8faa5b47575ffe4c04c6d16062aa128b34d03cae"
+      "sha256": "f0d42b02c7cf47ed8781a70e897894d95c1b524b6570f3e848e4190424a4c8bf"
     },
     "iccd-2026": {
       "id": "iccd-2026",
@@ -401,98 +398,96 @@
       "canonicalUrl": "https://icce-asia2026.org/2026/",
       "finalUrl": "https://icce-asia2026.org/2026/",
       "kind": "available",
-      "sha256": "3e21d423d9886576f90a09e936d1c047e9ed49aba568bfc5fb17e2307ca2147e"
+      "sha256": "e352a301bf627429f21db93704751f7920528d7770a157942fb5f956f6ad1162"
     },
     "iccv-2026": {
       "id": "iccv-2026",
       "canonicalUrl": "https://iccv.thecvf.com/",
       "finalUrl": "https://iccv.thecvf.com/",
       "kind": "available",
-      "sha256": "e4095471bdfea84899772dfcf9d245e412a7296893753c09e5b291875f6de8dc"
+      "sha256": "225451f2d9ea04380b9027c54cc2ef0d3bf28d28c4ea356faa770cfaba2f0b1d"
     },
     "icdcs-2026": {
       "id": "icdcs-2026",
       "canonicalUrl": "https://icdcs2026.icdcs.org/",
       "finalUrl": "https://icdcs2026.icdcs.org/",
       "kind": "available",
-      "sha256": "6c88b79eac90b94bc0abbf71990ec6aada31b9594c9c5769f4e4683bdc7498e6"
+      "sha256": "e48cd5edc7f367b6bb91b58814297fe636c64eec5bc16d39b0e009f799b5fe01"
     },
     "icecs-2026": {
       "id": "icecs-2026",
       "canonicalUrl": "https://www.icecs2026.gr/",
       "finalUrl": "https://www.icecs2026.gr/",
       "kind": "available",
-      "sha256": "df6fc5bc70aafa26bda94d3ce97ba07e51ac64e3ec2970dfd91674beacd5e784"
+      "sha256": "91d3bee92c7bbc2e788f91704efb1d00aac2b01c645e1346c8b7f46bccb53cbd"
     },
     "icecs-2027": {
       "id": "icecs-2027",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2027-ieee-34th-international-conference-electronics-circuits-and-systems",
-      "finalUrl": "https://ieee-cas.org/event/conference/2027-ieee-34th-international-conference-electronics-circuits-and-systems",
-      "kind": "available",
-      "sha256": "ededad64edbca95c4078e794eb17ec7032fb508ef4d59cd3ea020e029d22ccf0"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "icip-2026": {
       "id": "icip-2026",
       "canonicalUrl": "https://2026.ieeeicip.org/welcome/",
       "finalUrl": "https://2026.ieeeicip.org/welcome/",
       "kind": "available",
-      "sha256": "70890aea648ba386eb9b33ef12431cde3d8a577e7d0a9dd7f49629fae1078481"
+      "sha256": "1e659b58b3db45bcd411c9a04ce358696cb531584bcfaaec282d5bf39938ff0c"
     },
     "iclr-2026": {
       "id": "iclr-2026",
       "canonicalUrl": "https://iclr.cc/",
       "finalUrl": "https://iclr.cc/",
       "kind": "available",
-      "sha256": "2210a7a12275cf4d8837615244856706ccbd0ea3accd3402fbdfc2a1e0fc0fa0"
+      "sha256": "dd11f54a850fb4ccc9ff1243bfed9bfb98872d2b10082ac3e1cbb94a49d573de"
     },
     "iclr-2026:additional-1": {
       "id": "iclr-2026:additional-1",
       "canonicalUrl": "https://iclr.cc/Conferences/2026/CallForPapers",
       "finalUrl": "https://iclr.cc/Conferences/2026/CallForPapers",
       "kind": "available",
-      "sha256": "a36c026519bb87aef29c7737f74d02ffa13a5bb00c65ad7eaf55c1bab28cbd9c"
+      "sha256": "c766cd10bcf99f3817c4fcb2a2344cff11742b147516f2939656d463767093f5"
     },
     "icml-2026": {
       "id": "icml-2026",
       "canonicalUrl": "https://icml.cc/Conferences/2026/Dates",
       "finalUrl": "https://icml.cc/Conferences/2026/Dates",
       "kind": "available",
-      "sha256": "a51aad69c6b941817e8daad91ba6c7b18fae5e402d4ddaac119ff0cd26a367d8"
+      "sha256": "7ef0f0aad797bff38753f34a51372d0821ce4b8c5595ca90cdff3858fa245c50"
     },
     "icml-2026:additional-1": {
       "id": "icml-2026:additional-1",
       "canonicalUrl": "https://icml.cc/Conferences/2026/CallForPapers",
       "finalUrl": "https://icml.cc/Conferences/2026/CallForPapers",
       "kind": "available",
-      "sha256": "6645e5b85a992398dc7ac43791893d1d786c8487840df697c746abf4e569ee92"
+      "sha256": "16f6593338f1ffc163d27dae0cc65ad2a7adf36f612524f9162a9402c80c2524"
     },
     "icpr-2026": {
       "id": "icpr-2026",
       "canonicalUrl": "https://icpr2026.org/",
       "finalUrl": "https://icpr2026.org/",
       "kind": "available",
-      "sha256": "552cce8a3ac99202434b0bb8e7cd8718e40ab51730681ef6ed47de9240d26ff7"
+      "sha256": "14013eec229b4451158720d49d35560091ec588db35df23e9e896a1228baf11f"
     },
     "ijcai-2026": {
       "id": "ijcai-2026",
       "canonicalUrl": "https://2026.ijcai.org/important-dates/",
       "finalUrl": "https://2026.ijcai.org/important-dates/",
       "kind": "available",
-      "sha256": "53331c71898f034dfe73725eaf9ea9024d2f1a39002faa22b47154b5f8c7dadb"
+      "sha256": "998c6bbf1b085d1ca1679dd931d5581768da139c8fb8e0fdee673b2b765ce68a"
     },
     "interspeech-2026": {
       "id": "interspeech-2026",
       "canonicalUrl": "https://interspeech2026.org/",
       "finalUrl": "https://interspeech2026.org/en-AU",
       "kind": "available",
-      "sha256": "6c1dc9a5faec5c7ef5814bfc1588a1f3a2d0bf6dfeed7ba86ada79abc6e044fd"
+      "sha256": "90e4af276a019de7a17308ab63654bc803685b185060d5e1cd0972a662a6ee13"
     },
     "interspeech-2027": {
       "id": "interspeech-2027",
       "canonicalUrl": "https://interspeech2027.org/",
-      "finalUrl": "https://interspeech2027.org/",
-      "kind": "available",
-      "sha256": "2b73c27a3577073885c8cedc621fcf3eeb1b0b629a36c5fcbd6df58a83af32fb"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "isca-2026": {
       "id": "isca-2026",
@@ -513,7 +508,7 @@
       "canonicalUrl": "https://iscaconf.org/",
       "finalUrl": "https://iscaconf.org/",
       "kind": "available",
-      "sha256": "b34f6a3edcd037e0a1410dfbb3ffdd6ecee04fa26acc9d7d60c8ec333a331a8a"
+      "sha256": "d4914f13182da973cb40a459fe9d72bad826778d58e61859fe57f5dd6c1d8c99"
     },
     "iscas-2026": {
       "id": "iscas-2026",
@@ -526,14 +521,14 @@
       "canonicalUrl": "https://2027.ieee-iscas.org/",
       "finalUrl": "https://2027.ieee-iscas.org/",
       "kind": "available",
-      "sha256": "93c0d791e714995899a87de8463eb337b0f1aa2716d412607c80aec5cd12834d"
+      "sha256": "d937130fed6c2e29f92e841388b996c49bca97aa870fb8f9451adfb8f67e2bfb"
     },
     "isicas-2026": {
       "id": "isicas-2026",
       "canonicalUrl": "https://2026.ieee-isicas.org/",
       "finalUrl": "https://2026.ieee-isicas.org/",
       "kind": "available",
-      "sha256": "aea7f53d09ff734d89cf9dfb354128bbfd9f3136ecfbc80a183666a718594367"
+      "sha256": "e63bfdd5b082ba8d36161efb6b2c16d8151b262870db2afeaa451667067ff09b"
     },
     "islped-2026": {
       "id": "islped-2026",
@@ -554,21 +549,21 @@
       "canonicalUrl": "https://www.isscc.org/",
       "finalUrl": "https://www.isscc.org/",
       "kind": "available",
-      "sha256": "cf09984ec060243893de4f37ddcda61b6227a0a1e3d001d0dddc6854d0812820"
+      "sha256": "5829ba814f63add4fafb363ba0c2fefa333bdc7f9a7089e76c33eb43b502807d"
     },
     "isscc-2027": {
       "id": "isscc-2027",
       "canonicalUrl": "https://www.isscc.org/",
       "finalUrl": "https://www.isscc.org/",
       "kind": "available",
-      "sha256": "cf09984ec060243893de4f37ddcda61b6227a0a1e3d001d0dddc6854d0812820"
+      "sha256": "5829ba814f63add4fafb363ba0c2fefa333bdc7f9a7089e76c33eb43b502807d"
     },
     "kdd-1st-cycle-2026": {
       "id": "kdd-1st-cycle-2026",
       "canonicalUrl": "https://kdd2026.kdd.org/",
       "finalUrl": "https://kdd2026.kdd.org/",
       "kind": "available",
-      "sha256": "4a19c45d6550337e307275371752be596c90a0e8574e81e299fbc2c7250764af"
+      "sha256": "aaf4d13c57cbe6549c6315e3be17a3713141f8854e496b899b3c4d03d96e4a5c"
     },
     "kdd-1st-cycle-2027": {
       "id": "kdd-1st-cycle-2027",
@@ -587,7 +582,7 @@
       "canonicalUrl": "https://kdd2026.kdd.org/",
       "finalUrl": "https://kdd2026.kdd.org/",
       "kind": "available",
-      "sha256": "4a19c45d6550337e307275371752be596c90a0e8574e81e299fbc2c7250764af"
+      "sha256": "aaf4d13c57cbe6549c6315e3be17a3713141f8854e496b899b3c4d03d96e4a5c"
     },
     "kdd-2nd-cycle-2027": {
       "id": "kdd-2nd-cycle-2027",
@@ -600,21 +595,21 @@
       "canonicalUrl": "https://www.microarch.org/micro59/",
       "finalUrl": "https://www.microarch.org/micro59/",
       "kind": "available",
-      "sha256": "55d7adef7624df842708b85e4692a11ca2f971081ca2534c788025f517f4aec1"
+      "sha256": "7270fbf22c1801ffc4a00e374d2e0d899d4fa5e2d3b00c50c8b556baa50eacdb"
     },
     "mlsys-2026": {
       "id": "mlsys-2026",
       "canonicalUrl": "https://mlsys.org/",
       "finalUrl": "https://mlsys.org/",
       "kind": "available",
-      "sha256": "20c441b31d0b6a4dd010843d1fddd1b85bff97040d91466e25db620352e6dafb"
+      "sha256": "6b3141bec0302f2a341c5f3d5c7f3395de1b58270640b4d9fbe65100d6f9f8e5"
     },
     "mlsys-2027": {
       "id": "mlsys-2027",
       "canonicalUrl": "https://mlsys.org/",
       "finalUrl": "https://mlsys.org/",
       "kind": "available",
-      "sha256": "caf55eb210847d10882e65ef2cd374a4d2b6eecaf51e767574428f7887b25e1f"
+      "sha256": "8a08b564de9fa7fd5a877a93da595396731d2729c449ebd73e1d51b98a7631a3"
     },
     "mmsys-2026-1st": {
       "id": "mmsys-2026-1st",
@@ -635,28 +630,27 @@
       "canonicalUrl": "https://2027.acmmmsys.org/",
       "finalUrl": "https://2027.acmmmsys.org/",
       "kind": "available",
-      "sha256": "4ce3b79b2e6a17e2a1b5afba7a610391f244dc462eaa65e0d74ef45ae53b2bb2"
+      "sha256": "9351bc982bb5e3df89287478adf7fbdbe6cbbc6358c55664417adbfea89c0b85"
     },
     "mmsys-2027-2nd": {
       "id": "mmsys-2027-2nd",
       "canonicalUrl": "https://2027.acmmmsys.org/",
       "finalUrl": "https://2027.acmmmsys.org/",
       "kind": "available",
-      "sha256": "4ce3b79b2e6a17e2a1b5afba7a610391f244dc462eaa65e0d74ef45ae53b2bb2"
+      "sha256": "9351bc982bb5e3df89287478adf7fbdbe6cbbc6358c55664417adbfea89c0b85"
     },
     "mwscas-2026": {
       "id": "mwscas-2026",
       "canonicalUrl": "https://mwscas2026.org/",
       "finalUrl": "https://mwscas2026.org/",
       "kind": "available",
-      "sha256": "e6fb4a2411bb43266818081ad25f44f7e8a78b4bc9e5368b5e8df847e94e5a5f"
+      "sha256": "09138035541e9b29fdbf2390a0fd4a58830a5df06755ae655f0573e37034ea7c"
     },
     "mwscas-2027": {
       "id": "mwscas-2027",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2027-ieee-international-midwest-symposium-circuits-and-systems",
-      "finalUrl": "https://ieee-cas.org/event/conference/2027-ieee-international-midwest-symposium-circuits-and-systems",
-      "kind": "available",
-      "sha256": "e6a169cfc6dca50efae9fb607e63913ea33a0815e07d577c9585dba3da1047fc"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "naacl-2025": {
       "id": "naacl-2025",
@@ -670,42 +664,41 @@
       "canonicalUrl": "https://2027.naacl.org/",
       "finalUrl": "https://2027.naacl.org/",
       "kind": "available",
-      "sha256": "4f8d3781f395853d4de0c942d9340cc3704d3be43e92d1c9bdd6e611346718aa"
+      "sha256": "96a141555d836e84a5538bf757c6e32dcd0acc1d220ae6c6d9f778c92bb37cd8"
     },
     "neurips-2026": {
       "id": "neurips-2026",
       "canonicalUrl": "https://neurips.cc/Conferences/2026/Dates",
       "finalUrl": "https://neurips.cc/Conferences/2026/Dates",
       "kind": "available",
-      "sha256": "28f2442b41dd0a8e831705c4202c7b83785d13151d3ea78bab740c1e40f2b6a1"
+      "sha256": "d25f79672e2d7b795339e287ba03809d87e24e27e120549fff3f73dac72f219e"
     },
     "neurips-2026:additional-1": {
       "id": "neurips-2026:additional-1",
       "canonicalUrl": "https://neurips.cc/Conferences/2026/CallForPapers",
       "finalUrl": "https://neurips.cc/Conferences/2026/CallForPapers",
       "kind": "available",
-      "sha256": "6093a3e5997d6582ae039f94a4916c6406aad9262dba7c61a1f7a9deb409b7c4"
+      "sha256": "c3b603650e6520d39c05d6f205c6210bb31ee8d29fb07c651e1388203919e18c"
     },
     "newcas-2026": {
       "id": "newcas-2026",
       "canonicalUrl": "https://newcas.org/",
       "finalUrl": "https://newcas.org/",
       "kind": "available",
-      "sha256": "7d6ed6de28de6ebb918296c424a371191442dad8aabf02644e00eeb0abbc02f3"
+      "sha256": "efc41c475ad9f60f3786694b93b4e65c1ea31e5e09df42d99a15e519d0930999"
     },
     "newcas-2027": {
       "id": "newcas-2027",
       "canonicalUrl": "https://ieee-cas.org/event/conference/2027-ieee-25th-interregional-newcas-conference",
-      "finalUrl": "https://ieee-cas.org/event/conference/2027-ieee-25th-interregional-newcas-conference",
-      "kind": "available",
-      "sha256": "4593fa64994970d84af2f04b3d605ce410a3be122c5755df765604eb0a5aa1b1"
+      "kind": "unavailable",
+      "reason": "Error"
     },
     "nice-2027": {
       "id": "nice-2027",
       "canonicalUrl": "https://niceworkshop.org/nice-2027/",
       "finalUrl": "https://niceworkshop.org/nice-2027/",
       "kind": "available",
-      "sha256": "6cc926ffdcb36813b6f4e1bcc806c2254a9464552c10aaec41e382cd9311c0e2"
+      "sha256": "1355d787aa3ca38d4431ed7953c6c0e1fd5a9ea99561b05a366b45150c3e152d"
     },
     "pakdd-2026": {
       "id": "pakdd-2026",
@@ -732,7 +725,7 @@
       "canonicalUrl": "https://www.sigapp.org/sac/sac2027/",
       "finalUrl": "https://www.sigapp.org/sac/sac2027/",
       "kind": "available",
-      "sha256": "282eedaf9115691510461fff2ed47e7bc04fff8bf263c7b66f1d682ec93844fe"
+      "sha256": "1547e10e1c474a739a2048cfddd1fcd80b9cd5d81199f8c012cef1154ffb2762"
     },
     "sensys-2026-2nd": {
       "id": "sensys-2026-2nd",
@@ -746,42 +739,42 @@
       "canonicalUrl": "https://sensys.acm.org/2027/",
       "finalUrl": "https://sensys.acm.org/2027/",
       "kind": "available",
-      "sha256": "4f9270354bc4c8b0dc7111c3ae8919f8ebbe0bf70ea85e21b3e9ff511d906171"
+      "sha256": "01bb03c03c18cb52a01c159d5d2d676797a59e1c02c647490fc1da321675a7fd"
     },
     "sensys-2027-1st": {
       "id": "sensys-2027-1st",
       "canonicalUrl": "https://sensys.acm.org/2027/",
       "finalUrl": "https://sensys.acm.org/2027/",
       "kind": "available",
-      "sha256": "4f9270354bc4c8b0dc7111c3ae8919f8ebbe0bf70ea85e21b3e9ff511d906171"
+      "sha256": "01bb03c03c18cb52a01c159d5d2d676797a59e1c02c647490fc1da321675a7fd"
     },
     "sensys-2027-2nd": {
       "id": "sensys-2027-2nd",
       "canonicalUrl": "https://sensys.acm.org/2027/",
       "finalUrl": "https://sensys.acm.org/2027/",
       "kind": "available",
-      "sha256": "4f9270354bc4c8b0dc7111c3ae8919f8ebbe0bf70ea85e21b3e9ff511d906171"
+      "sha256": "01bb03c03c18cb52a01c159d5d2d676797a59e1c02c647490fc1da321675a7fd"
     },
     "siggraph-2026": {
       "id": "siggraph-2026",
       "canonicalUrl": "https://s2026.siggraph.org/",
       "finalUrl": "https://s2026.siggraph.org/",
       "kind": "available",
-      "sha256": "18ee1dccd98bc7a25a8b5b3b4bfdcd2b318c5fe5f3efbae01a8d8913e8f57b2c"
+      "sha256": "5e466a2841b9ba582184748a5cc10b1cd6dbfadba1dacb8426ac5093b2b7dd33"
     },
     "siggraph-asia-2026": {
       "id": "siggraph-asia-2026",
       "canonicalUrl": "https://asia.siggraph.org/2026/",
       "finalUrl": "https://asia.siggraph.org/2026/",
       "kind": "available",
-      "sha256": "f5e596177ed40afd2687da8b16cee15aa04cad54a5034479eeead73ad41c99d2"
+      "sha256": "673933da6cb1e8ae947159cc11d61c4167dbea048d89566f5acff1c8407ed400"
     },
     "socc-2026": {
       "id": "socc-2026",
       "canonicalUrl": "https://www.ieee-socc.org/",
       "finalUrl": "https://www.ieee-socc.org/",
       "kind": "available",
-      "sha256": "e6a190e6f5358451e044d95750b9b92e428b4df4082e5ae97eccdcd94e29ac68"
+      "sha256": "eb6b8528e1b80a5dd7df8672f53a2a1fbcd0ba0d7d1aaf19b8413d2de13fdabb"
     },
     "uai-2026": {
       "id": "uai-2026",
@@ -795,49 +788,49 @@
       "canonicalUrl": "https://www.ubicomp.org/ubicomp-iswc-2026/",
       "finalUrl": "https://www.ubicomp.org/ubicomp-iswc-2026/",
       "kind": "available",
-      "sha256": "9813263892eeb3a562dfea9e6a198565db3faee208a9493f615b747e8c0dc8fc"
+      "sha256": "aed993180845e835b70f3a2618168a78364f715d8cffe4807a902003406bc978"
     },
     "ubicomp-2027": {
       "id": "ubicomp-2027",
       "canonicalUrl": "https://www.ubicomp.org/",
       "finalUrl": "https://www.ubicomp.org/ubicomp-iswc-2026/",
       "kind": "available",
-      "sha256": "9813263892eeb3a562dfea9e6a198565db3faee208a9493f615b747e8c0dc8fc"
+      "sha256": "aed993180845e835b70f3a2618168a78364f715d8cffe4807a902003406bc978"
     },
     "vcip-2026": {
       "id": "vcip-2026",
       "canonicalUrl": "https://vcip-2026.org/",
       "finalUrl": "https://vcip-2026.org/",
       "kind": "available",
-      "sha256": "c418e22aa9ca69becd7e56fff5639886d60246bbbd506307864ff2b42a2107f7"
+      "sha256": "ab244eb99f6bf8e16013351a79b8b98ecd7b3d291aad1a9b257a611b72646649"
     },
     "vlsi-2026": {
       "id": "vlsi-2026",
       "canonicalUrl": "https://www.vlsisymposium.org/",
       "finalUrl": "https://www.vlsisymposium.org/",
       "kind": "available",
-      "sha256": "9ec78fbbd4f93cd463ea68c96158d4e436e5a06f11ff697def8963f3f6a809f7"
+      "sha256": "4725d6a72a6dbb755299d567ac7bde0eaf82a300ef0a9c460c6c92fed738b9cb"
     },
     "vlsi-2027": {
       "id": "vlsi-2027",
       "canonicalUrl": "https://www.vlsisymposium.org/",
       "finalUrl": "https://www.vlsisymposium.org/",
       "kind": "available",
-      "sha256": "9ec78fbbd4f93cd463ea68c96158d4e436e5a06f11ff697def8963f3f6a809f7"
+      "sha256": "4725d6a72a6dbb755299d567ac7bde0eaf82a300ef0a9c460c6c92fed738b9cb"
     },
     "wacv-2026": {
       "id": "wacv-2026",
-      "canonicalUrl": "https://wacv.thecvf.com/",
-      "finalUrl": "https://wacv.thecvf.com/",
+      "canonicalUrl": "https://wacv.thecvf.com/Conferences/2026",
+      "finalUrl": "https://wacv.thecvf.com/Conferences/2026",
       "kind": "available",
-      "sha256": "c156403dac0a1ee0d0cb63b245e87afce030be041a555d9329ca8b5d85dd6ac0"
+      "sha256": "42d56cdef8cc1233ed60181149e7a9a38862fc856b42f600a89645a3bf8ce9ef"
     },
     "wcci-2026": {
       "id": "wcci-2026",
       "canonicalUrl": "https://attend.ieee.org/wcci-2026/important-dates-deadlines/",
       "finalUrl": "https://attend.ieee.org/wcci-2026/important-dates-deadlines/",
       "kind": "available",
-      "sha256": "689a0880b0464e9d67aa365f3fd181b2e8d346068ee8ef6b7a57385412f39c6d"
+      "sha256": "e9afa03b807e61d75af2256ca3120f7844ce466d4aba11350b4bdafcfbdb8ad3"
     }
   }
 }
