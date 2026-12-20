@@ -3439,9 +3439,9 @@
           "id": "eurosys-2027-spring-final_notification",
           "label": "최종 결과 발표",
           "kind": "final_notification",
-          "dueAtUtc": "2026-08-22T11:59:59Z",
-          "displayDate": "2026. 8. 21",
-          "timezone": "AoE (UTC-12) · 시간대 가정",
+          "dueAtUtc": "2027-01-30T11:59:59Z",
+          "displayDate": "2027. 1. 29",
+          "timezone": "AoE (-12:00, assumed)",
           "status": "timezone-review-needed",
           "track": "Main conference"
         }
@@ -10249,6 +10249,17 @@
       "rawValue": "September 30th, 2026",
       "locator": "#important-dates",
       "confidence": 0.72
+    },
+    {
+      "id": "auto-eurosys-2027-spring:eurosys-2027-spring-final_notification:2026-12-20",
+      "editionId": "eurosys-2027-spring",
+      "deadlineId": "eurosys-2027-spring-final_notification",
+      "sourceTitle": "EuroSys 2027-Spring official page · automated extraction",
+      "sourceUrl": "https://2027.eurosys.org/index.html",
+      "checkedAt": "2026-12-20T20:52:12.749Z",
+      "rawValue": "January 29, 2027",
+      "locator": "#important-dates",
+      "confidence": 0.72
     }
   ],
   "history": [
@@ -10386,6 +10397,15 @@
       "before": "연구실 Notion Timeline 기반 잠정 일정",
       "after": "2026-09-01 공식 CFP 페이지 대조 일정",
       "state": "accepted"
+    },
+    {
+      "id": "auto-eurosys-2027-spring:eurosys-2027-spring-final_notification:2026-12-20",
+      "editionId": "eurosys-2027-spring",
+      "changedAt": "2026-12-20T20:52:12.749Z",
+      "summary": "공식 페이지 자동 추출 날짜 변경 제안",
+      "before": "2026-08-22T11:59:59Z",
+      "after": "2027-01-30T11:59:59Z",
+      "state": "pending"
     }
   ]
 }
