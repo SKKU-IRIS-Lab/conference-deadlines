@@ -326,7 +326,7 @@
       "canonicalUrl": "https://2027.eurosys.org/index.html",
       "finalUrl": "https://2027.eurosys.org/index.html",
       "kind": "available",
-      "sha256": "181a86919e235c92fdbeb97b74dd6555cde4588267a768576cd84cb1332e88ef"
+      "sha256": "c2ec8edc364218028404bee67fb01631572461827854ccdfdcbe2d61ffc72742"
     },
     "eurosys-2027-spring": {
       "id": "eurosys-2027-spring",
@@ -380,7 +380,7 @@
       "canonicalUrl": "https://2027.ieeeicassp.org/",
       "finalUrl": "https://2027.ieeeicassp.org/",
       "kind": "available",
-      "sha256": "ca5b364db5f9c9758eac5ffb3f6c6dfd16ac0ed90a1d8f4d8e949c564c253bae"
+      "sha256": "ef32277ceaef1436644bd9686eccaf3e132aeb21114d088f222abb6dfa8a5bef"
     },
     "iccad-2026": {
       "id": "iccad-2026",
@@ -526,7 +526,7 @@
       "canonicalUrl": "https://2027.ieee-iscas.org/",
       "finalUrl": "https://2027.ieee-iscas.org/",
       "kind": "available",
-      "sha256": "93c0d791e714995899a87de8463eb337b0f1aa2716d412607c80aec5cd12834d"
+      "sha256": "d89e31106a7470b14ad11a9b97d7b4c34c61f424bf200bcf793df5a6f477ed91"
     },
     "isicas-2026": {
       "id": "isicas-2026",
